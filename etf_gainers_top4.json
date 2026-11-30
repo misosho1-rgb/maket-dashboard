@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-11-30T00:59:52.391714+00:00",
+  "generated_at": "2026-11-30T09:33:47.169842+00:00",
   "items": [
     {
       "code": "0198D0",
       "name": "1Q SK하이닉스선물단일종목레버리지",
-      "price": 3800.0,
-      "change_rate": 16.21,
+      "price": 3930.0,
+      "change_rate": 20.18,
       "three_month_return": -64.6487,
-      "volume": 18500
-    },
-    {
-      "code": "0194T0",
-      "name": "ACE SK하이닉스단일종목레버리지",
-      "price": 3665.0,
-      "change_rate": 15.98,
-      "three_month_return": -64.6137,
-      "volume": 46552
+      "volume": 70729
     },
     {
       "code": "0197W0",
       "name": "SOL SK하이닉스단일종목레버리지",
-      "price": 3600.0,
-      "change_rate": 15.76,
+      "price": 3735.0,
+      "change_rate": 20.1,
       "three_month_return": -64.6591,
-      "volume": 105217
+      "volume": 598095
     },
     {
-      "code": "0195S0",
-      "name": "TIGER SK하이닉스단일종목레버리지",
-      "price": 3655.0,
-      "change_rate": 15.66,
-      "three_month_return": -64.5343,
-      "volume": 6763504
+      "code": "0193T0",
+      "name": "KODEX SK하이닉스단일종목레버리지",
+      "price": 4455.0,
+      "change_rate": 19.92,
+      "three_month_return": -64.7534,
+      "volume": 24395238
+    },
+    {
+      "code": "0194T0",
+      "name": "ACE SK하이닉스단일종목레버리지",
+      "price": 3785.0,
+      "change_rate": 19.78,
+      "three_month_return": -64.6137,
+      "volume": 146011
     }
   ]
 }
