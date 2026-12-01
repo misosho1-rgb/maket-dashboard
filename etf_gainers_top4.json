@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-11-30T22:59:23.910873+00:00",
+  "generated_at": "2026-12-01T11:32:45.213507+00:00",
   "items": [
     {
-      "code": "0198D0",
-      "name": "1Q SK하이닉스선물단일종목레버리지",
+      "code": "243890",
+      "name": "TIGER 200에너지화학레버리지",
+      "price": 4845.0,
+      "change_rate": 8.88,
+      "three_month_return": -47.4306,
+      "volume": 52592
+    },
+    {
+      "code": "0194R0",
+      "name": "KIWOOM SK하이닉스선물단일종목레버리지",
       "price": 3930.0,
-      "change_rate": 20.18,
-      "three_month_return": -64.6487,
-      "volume": 70729
+      "change_rate": 8.86,
+      "three_month_return": -55.039,
+      "volume": 138685
     },
     {
-      "code": "0197W0",
-      "name": "SOL SK하이닉스단일종목레버리지",
-      "price": 3735.0,
-      "change_rate": 20.1,
-      "three_month_return": -64.6591,
-      "volume": 598095
+      "code": "0208N0",
+      "name": "IBK 코스피액티브",
+      "price": 5630.0,
+      "change_rate": 7.44,
+      "three_month_return": -29.9934,
+      "volume": 60697
     },
     {
-      "code": "0193T0",
-      "name": "KODEX SK하이닉스단일종목레버리지",
-      "price": 4455.0,
-      "change_rate": 19.92,
-      "three_month_return": -64.7534,
-      "volume": 24395238
-    },
-    {
-      "code": "0194T0",
-      "name": "ACE SK하이닉스단일종목레버리지",
-      "price": 3785.0,
-      "change_rate": 19.78,
-      "three_month_return": -64.6137,
-      "volume": 146011
+      "code": "0195S0",
+      "name": "TIGER SK하이닉스단일종목레버리지",
+      "price": 4020.0,
+      "change_rate": 7.2,
+      "three_month_return": -54.1004,
+      "volume": 18235587
     }
   ]
 }
