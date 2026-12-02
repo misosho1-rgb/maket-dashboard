@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-01T11:32:45.213507+00:00",
+  "generated_at": "2026-12-02T09:43:47.132809+00:00",
   "items": [
     {
-      "code": "243890",
-      "name": "TIGER 200에너지화학레버리지",
-      "price": 4845.0,
-      "change_rate": 8.88,
-      "three_month_return": -47.4306,
-      "volume": 52592
+      "code": "487240",
+      "name": "KODEX AI전력핵심설비",
+      "price": 26700.0,
+      "change_rate": 7.12,
+      "three_month_return": -31.3456,
+      "volume": 5609558
     },
     {
-      "code": "0194R0",
-      "name": "KIWOOM SK하이닉스선물단일종목레버리지",
-      "price": 3930.0,
-      "change_rate": 8.86,
-      "three_month_return": -55.039,
-      "volume": 138685
+      "code": "491820",
+      "name": "HANARO 전력설비투자",
+      "price": 32075.0,
+      "change_rate": 7.04,
+      "three_month_return": -30.9324,
+      "volume": 84736
     },
     {
-      "code": "0208N0",
-      "name": "IBK 코스피액티브",
-      "price": 5630.0,
-      "change_rate": 7.44,
-      "three_month_return": -29.9934,
-      "volume": 60697
+      "code": "0117V0",
+      "name": "TIGER 코리아AI전력기기TOP3플러스",
+      "price": 14150.0,
+      "change_rate": 6.31,
+      "three_month_return": -29.8736,
+      "volume": 3462567
     },
     {
-      "code": "0195S0",
-      "name": "TIGER SK하이닉스단일종목레버리지",
-      "price": 4020.0,
-      "change_rate": 7.2,
-      "three_month_return": -54.1004,
-      "volume": 18235587
+      "code": "243880",
+      "name": "TIGER 200IT레버리지",
+      "price": 163810.0,
+      "change_rate": 5.79,
+      "three_month_return": -52.9332,
+      "volume": 120680
     }
   ]
 }
