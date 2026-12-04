@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-03T12:08:39.601419+00:00",
+  "generated_at": "2026-12-04T08:05:40.348005+00:00",
   "items": [
+    {
+      "stock": "셀트리온",
+      "title": "이제는 미국 알레르기 시장도 접수",
+      "firm": "IBK투자증권",
+      "date": "2026.12.04",
+      "link": "https://finance.naver.com/research/company_read.naver?nid=98651&page=1"
+    },
     {
       "stock": "POSCO홀딩스",
       "title": "불확실한 시기 업종 내 대안주",
@@ -63,13 +70,6 @@
       "firm": "IBK투자증권",
       "date": "2026.11.13",
       "link": "https://finance.naver.com/research/company_read.naver?nid=98129&page=1"
-    },
-    {
-      "stock": "기아",
-      "title": "3Q26 Review: 그동안 좋았던 만큼, 실망도 크다",
-      "firm": "삼성증권",
-      "date": "2026.11.12",
-      "link": "https://finance.naver.com/research/company_read.naver?nid=98075&page=1"
     }
   ]
 }

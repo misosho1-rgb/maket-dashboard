@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-03T12:08:30.966110+00:00",
+  "generated_at": "2026-12-04T08:05:32.700128+00:00",
   "items": [
     {
-      "code": "0100K0",
-      "name": "KODEX 방산TOP10레버리지",
-      "price": 3175.0,
-      "change_rate": 15.25,
-      "three_month_return": -50.8036,
-      "volume": 1326678
+      "code": "0197X0",
+      "name": "SOL SK하이닉스선물단일종목인버스2X",
+      "price": 7480.0,
+      "change_rate": 12.31,
+      "three_month_return": -14.8338,
+      "volume": 52126532
     },
     {
-      "code": "0104G0",
-      "name": "PLUS K방산레버리지",
-      "price": 2685.0,
-      "change_rate": 13.29,
-      "three_month_return": -55.5348,
-      "volume": 214693
+      "code": "0193L0",
+      "name": "PLUS 삼성전자선물단일종목인버스2X",
+      "price": 12540.0,
+      "change_rate": 11.71,
+      "three_month_return": 11.2487,
+      "volume": 815429
     },
     {
-      "code": "0209Z0",
-      "name": "ACE 코리아AI전력TOP10",
-      "price": 6020.0,
-      "change_rate": 12.95,
-      "three_month_return": -20.6255,
-      "volume": 311633
+      "code": "252670",
+      "name": "KODEX 200선물인버스2X",
+      "price": 105.0,
+      "change_rate": 10.53,
+      "three_month_return": 14.4578,
+      "volume": 12958366751
     },
     {
-      "code": "0117V0",
-      "name": "TIGER 코리아AI전력기기TOP3플러스",
-      "price": 15980.0,
-      "change_rate": 12.93,
-      "three_month_return": -21.126,
-      "volume": 4413808
+      "code": "252420",
+      "name": "RISE 200선물인버스2X",
+      "price": 112.0,
+      "change_rate": 9.8,
+      "three_month_return": 15.909,
+      "volume": 3379956
     }
   ]
 }
