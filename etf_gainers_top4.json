@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-06T20:59:51.169962+00:00",
+  "generated_at": "2026-12-07T02:19:21.427380+00:00",
   "items": [
     {
-      "code": "0197X0",
-      "name": "SOL SK하이닉스선물단일종목인버스2X",
-      "price": 7480.0,
-      "change_rate": 12.31,
-      "three_month_return": 2.4657,
-      "volume": 52126532
+      "code": "225130",
+      "name": "ACE 골드선물 레버리지(합성 H)",
+      "price": 34300.0,
+      "change_rate": 6.74,
+      "three_month_return": -36.4545,
+      "volume": 3237
     },
     {
-      "code": "0193L0",
-      "name": "PLUS 삼성전자선물단일종목인버스2X",
-      "price": 12540.0,
-      "change_rate": 11.71,
-      "three_month_return": 30.557,
-      "volume": 815429
+      "code": "243890",
+      "name": "TIGER 200에너지화학레버리지",
+      "price": 5085.0,
+      "change_rate": 6.72,
+      "three_month_return": -46.5808,
+      "volume": 10452
     },
     {
-      "code": "252670",
-      "name": "KODEX 200선물인버스2X",
-      "price": 105.0,
-      "change_rate": 10.53,
-      "three_month_return": 32.9113,
-      "volume": 12958366751
+      "code": "0189B0",
+      "name": "TIGER 은액티브",
+      "price": 5570.0,
+      "change_rate": 6.5,
+      "three_month_return": -36.0636,
+      "volume": 123090
     },
     {
-      "code": "252420",
-      "name": "RISE 200선물인버스2X",
-      "price": 112.0,
-      "change_rate": 9.8,
-      "three_month_return": 31.7647,
-      "volume": 3379956
+      "code": "144600",
+      "name": "KODEX 은선물(H)",
+      "price": 7365.0,
+      "change_rate": 6.35,
+      "three_month_return": -35.939,
+      "volume": 493614
     }
   ]
 }
