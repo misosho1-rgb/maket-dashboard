@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-07T02:19:21.427380+00:00",
+  "generated_at": "2026-12-07T11:50:31.474693+00:00",
   "items": [
     {
       "code": "225130",
       "name": "ACE 골드선물 레버리지(합성 H)",
-      "price": 34300.0,
-      "change_rate": 6.74,
+      "price": 34165.0,
+      "change_rate": 6.32,
       "three_month_return": -36.4545,
-      "volume": 3237
+      "volume": 4900
     },
     {
-      "code": "243890",
-      "name": "TIGER 200에너지화학레버리지",
-      "price": 5085.0,
-      "change_rate": 6.72,
-      "three_month_return": -46.5808,
-      "volume": 10452
-    },
-    {
-      "code": "0189B0",
-      "name": "TIGER 은액티브",
-      "price": 5570.0,
-      "change_rate": 6.5,
-      "three_month_return": -36.0636,
-      "volume": 123090
+      "code": "117680",
+      "name": "KODEX 철강",
+      "price": 10620.0,
+      "change_rate": 6.25,
+      "three_month_return": -21.1177,
+      "volume": 380735
     },
     {
       "code": "144600",
       "name": "KODEX 은선물(H)",
-      "price": 7365.0,
-      "change_rate": 6.35,
+      "price": 7345.0,
+      "change_rate": 6.06,
       "three_month_return": -35.939,
-      "volume": 493614
+      "volume": 608696
+    },
+    {
+      "code": "0189B0",
+      "name": "TIGER 은액티브",
+      "price": 5540.0,
+      "change_rate": 5.93,
+      "three_month_return": -36.0636,
+      "volume": 153630
     }
   ]
 }
