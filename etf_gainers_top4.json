@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-08T00:56:47.320745+00:00",
+  "generated_at": "2026-12-08T11:33:16.176416+00:00",
   "items": [
     {
       "code": "462330",
       "name": "KODEX 2차전지산업레버리지",
-      "price": 682.0,
-      "change_rate": 8.6,
+      "price": 729.0,
+      "change_rate": 16.08,
       "three_month_return": -40.5866,
-      "volume": 47794554
+      "volume": 136795875
     },
     {
       "code": "412570",
       "name": "TIGER 2차전지TOP10레버리지",
-      "price": 801.0,
-      "change_rate": 7.81,
+      "price": 860.0,
+      "change_rate": 15.75,
       "three_month_return": -41.0318,
-      "volume": 4311718
+      "volume": 12175541
+    },
+    {
+      "code": "0005D0",
+      "name": "SOL 전고체배터리&실리콘음극재",
+      "price": 14745.0,
+      "change_rate": 10.99,
+      "three_month_return": -9.7487,
+      "volume": 1641239
     },
     {
       "code": "243890",
       "name": "TIGER 200에너지화학레버리지",
-      "price": 5375.0,
-      "change_rate": 6.65,
+      "price": 5545.0,
+      "change_rate": 10.02,
       "three_month_return": -44.6458,
-      "volume": 71515
-    },
-    {
-      "code": "291130",
-      "name": "ACE MSCI멕시코(합성)",
-      "price": 16840.0,
-      "change_rate": 5.81,
-      "three_month_return": -9.5482,
-      "volume": 1131
+      "volume": 84532
     }
   ]
 }
