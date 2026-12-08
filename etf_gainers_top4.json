@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-07T11:50:31.474693+00:00",
+  "generated_at": "2026-12-08T00:56:47.320745+00:00",
   "items": [
     {
-      "code": "225130",
-      "name": "ACE 골드선물 레버리지(합성 H)",
-      "price": 34165.0,
-      "change_rate": 6.32,
-      "three_month_return": -36.4545,
-      "volume": 4900
+      "code": "462330",
+      "name": "KODEX 2차전지산업레버리지",
+      "price": 682.0,
+      "change_rate": 8.6,
+      "three_month_return": -40.5866,
+      "volume": 47794554
     },
     {
-      "code": "117680",
-      "name": "KODEX 철강",
-      "price": 10620.0,
-      "change_rate": 6.25,
-      "three_month_return": -21.1177,
-      "volume": 380735
+      "code": "412570",
+      "name": "TIGER 2차전지TOP10레버리지",
+      "price": 801.0,
+      "change_rate": 7.81,
+      "three_month_return": -41.0318,
+      "volume": 4311718
     },
     {
-      "code": "144600",
-      "name": "KODEX 은선물(H)",
-      "price": 7345.0,
-      "change_rate": 6.06,
-      "three_month_return": -35.939,
-      "volume": 608696
+      "code": "243890",
+      "name": "TIGER 200에너지화학레버리지",
+      "price": 5375.0,
+      "change_rate": 6.65,
+      "three_month_return": -44.6458,
+      "volume": 71515
     },
     {
-      "code": "0189B0",
-      "name": "TIGER 은액티브",
-      "price": 5540.0,
-      "change_rate": 5.93,
-      "three_month_return": -36.0636,
-      "volume": 153630
+      "code": "291130",
+      "name": "ACE MSCI멕시코(합성)",
+      "price": 16840.0,
+      "change_rate": 5.81,
+      "three_month_return": -9.5482,
+      "volume": 1131
     }
   ]
 }
