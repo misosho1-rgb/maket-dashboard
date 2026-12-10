@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-09T22:37:40.437438+00:00",
+  "generated_at": "2026-12-10T10:57:02.913606+00:00",
   "items": [
     {
-      "code": "0197X0",
-      "name": "SOL SK하이닉스선물단일종목인버스2X",
-      "price": 7735.0,
-      "change_rate": 5.96,
-      "three_month_return": 20.7609,
-      "volume": 14864658
+      "code": "0194M0",
+      "name": "ACE 삼성전자단일종목레버리지",
+      "price": 5140.0,
+      "change_rate": 6.86,
+      "three_month_return": -58.5881,
+      "volume": 10481
     },
     {
-      "code": "491630",
-      "name": "RISE 미국반도체인버스(합성 H)",
-      "price": 6385.0,
-      "change_rate": 5.62,
-      "three_month_return": 14.7058,
-      "volume": 9644
+      "code": "423920",
+      "name": "TIGER 미국필라델피아반도체레버리지(합성)",
+      "price": 37950.0,
+      "change_rate": 6.57,
+      "three_month_return": -54.3683,
+      "volume": 214039
     },
     {
-      "code": "0193L0",
-      "name": "PLUS 삼성전자선물단일종목인버스2X",
-      "price": 13380.0,
-      "change_rate": 4.69,
-      "three_month_return": 48.6046,
-      "volume": 174600
+      "code": "0193K0",
+      "name": "PLUS 삼성전자단일종목레버리지",
+      "price": 5650.0,
+      "change_rate": 6.5,
+      "three_month_return": -58.2613,
+      "volume": 828
     },
     {
-      "code": "0050E0",
-      "name": "PLUS 미국AI에이전트",
-      "price": 8040.0,
-      "change_rate": 4.08,
-      "three_month_return": -5.5624,
-      "volume": 37698
+      "code": "0195S0",
+      "name": "TIGER SK하이닉스단일종목레버리지",
+      "price": 4030.0,
+      "change_rate": 6.47,
+      "three_month_return": -62.801,
+      "volume": 17673551
     }
   ]
 }
