@@ -1,85 +1,85 @@
 {
-  "generated_at": "2026-12-10T10:57:02.913606+00:00",
+  "generated_at": "2026-12-11T04:04:00.040740+00:00",
   "items": [
     {
       "code": "252670",
       "name": "KODEX 200선물인버스2X",
-      "price": 103.0,
-      "change_rate": -2.83,
-      "three_month_return": 51.4285,
-      "volume": 6884966237
+      "price": 113.0,
+      "change_rate": 9.71,
+      "three_month_return": 45.0704,
+      "volume": 3989248139
     },
     {
       "code": "114800",
       "name": "KODEX 인버스",
-      "price": 1232.0,
-      "change_rate": -2.07,
-      "three_month_return": 28.6298,
-      "volume": 887509685
+      "price": 1299.0,
+      "change_rate": 5.44,
+      "three_month_return": 25.7142,
+      "volume": 571202502
     },
     {
       "code": "252710",
       "name": "TIGER 200선물인버스2X",
-      "price": 111.0,
-      "change_rate": -3.48,
-      "three_month_return": 49.3506,
-      "volume": 187124197
+      "price": 124.0,
+      "change_rate": 11.71,
+      "three_month_return": 46.0526,
+      "volume": 135144750
     },
     {
       "code": "233740",
       "name": "KODEX 코스닥150레버리지",
-      "price": 4450.0,
-      "change_rate": 1.83,
-      "three_month_return": -37.2578,
-      "volume": 178993121
+      "price": 4090.0,
+      "change_rate": -8.09,
+      "three_month_return": -38.4509,
+      "volume": 101992004
     },
     {
       "code": "462330",
       "name": "KODEX 2차전지산업레버리지",
-      "price": 751.0,
-      "change_rate": 2.46,
-      "three_month_return": -35.8144,
-      "volume": 114748287
+      "price": 712.0,
+      "change_rate": -5.19,
+      "three_month_return": -33.1851,
+      "volume": 73689406
     },
     {
       "code": "251340",
       "name": "KODEX 코스닥150선물인버스",
-      "price": 2645.0,
-      "change_rate": -0.94,
-      "three_month_return": 11.0187,
-      "volume": 61719512
-    },
-    {
-      "code": "229200",
-      "name": "KODEX 코스닥150",
-      "price": 11835.0,
-      "change_rate": 1.02,
-      "three_month_return": -17.0326,
-      "volume": 43509103
+      "price": 2755.0,
+      "change_rate": 4.16,
+      "three_month_return": 11.8393,
+      "volume": 52654930
     },
     {
       "code": "0193T0",
       "name": "KODEX SK하이닉스단일종목레버리지",
-      "price": 4715.0,
-      "change_rate": 5.48,
-      "three_month_return": -62.75,
-      "volume": 32486117
+      "price": 4030.0,
+      "change_rate": -14.53,
+      "three_month_return": -60.4115,
+      "volume": 21621132
     },
     {
-      "code": "122630",
-      "name": "KODEX 레버리지",
-      "price": 58780.0,
-      "change_rate": 4.08,
-      "three_month_return": -51.1378,
-      "volume": 23906824
+      "code": "229200",
+      "name": "KODEX 코스닥150",
+      "price": 11345.0,
+      "change_rate": -4.14,
+      "three_month_return": -17.6123,
+      "volume": 19593872
+    },
+    {
+      "code": "379800",
+      "name": "KODEX 미국S&P500",
+      "price": 21045.0,
+      "change_rate": -1.75,
+      "three_month_return": -6.8738,
+      "volume": 15013746
     },
     {
       "code": "360750",
       "name": "TIGER 미국S&P500",
-      "price": 23630.0,
-      "change_rate": 0.17,
-      "three_month_return": -7.1277,
-      "volume": 21233827
+      "price": 23220.0,
+      "change_rate": -1.74,
+      "three_month_return": -6.8422,
+      "volume": 14606394
     }
   ]
 }
