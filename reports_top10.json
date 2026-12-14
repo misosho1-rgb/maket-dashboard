@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-13T18:07:20.296267+00:00",
+  "generated_at": "2026-12-14T08:04:26.600481+00:00",
   "items": [
+    {
+      "stock": "삼성전자",
+      "title": "4Q26 실적 기대치 하회 예상",
+      "firm": "키움증권",
+      "date": "2026.12.14",
+      "link": "https://finance.naver.com/research/company_read.naver?nid=98746&page=1"
+    },
     {
       "stock": "셀트리온",
       "title": "이제는 미국 알레르기 시장도 접수",
@@ -63,13 +70,6 @@
       "firm": "유진투자증권",
       "date": "2026.11.13",
       "link": "https://finance.naver.com/research/company_read.naver?nid=98156&page=1"
-    },
-    {
-      "stock": "NAVER",
-      "title": "겨울은 투자, 봄부터는 2조 계약의 온기가 돈다",
-      "firm": "IBK투자증권",
-      "date": "2026.11.13",
-      "link": "https://finance.naver.com/research/company_read.naver?nid=98129&page=1"
     }
   ]
 }
