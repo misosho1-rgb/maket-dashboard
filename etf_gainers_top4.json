@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-14T08:04:19.207405+00:00",
+  "generated_at": "2026-12-15T05:25:00.078367+00:00",
   "items": [
     {
-      "code": "423920",
-      "name": "TIGER 미국필라델피아반도체레버리지(합성)",
-      "price": 38450.0,
-      "change_rate": 9.83,
-      "three_month_return": -53.6397,
-      "volume": 155937
+      "code": "0197X0",
+      "name": "SOL SK하이닉스선물단일종목인버스2X",
+      "price": 8860.0,
+      "change_rate": 9.25,
+      "three_month_return": 22.7857,
+      "volume": 14477422
     },
     {
-      "code": "0221Z0",
-      "name": "ACE K바이오코스닥액티브",
-      "price": 9595.0,
-      "change_rate": 9.16,
-      "three_month_return": -7.425,
-      "volume": 232946
+      "code": "252420",
+      "name": "RISE 200선물인버스2X",
+      "price": 127.0,
+      "change_rate": 7.63,
+      "three_month_return": 42.1686,
+      "volume": 1358168
     },
     {
-      "code": "278240",
-      "name": "RISE 코스닥150선물레버리지",
-      "price": 4920.0,
-      "change_rate": 8.73,
-      "three_month_return": -40.2246,
-      "volume": 23930
+      "code": "252670",
+      "name": "KODEX 200선물인버스2X",
+      "price": 120.0,
+      "change_rate": 7.14,
+      "three_month_return": 43.5897,
+      "volume": 6390998859
     },
     {
-      "code": "291630",
-      "name": "KIWOOM 코스닥150선물레버리지",
-      "price": 2220.0,
-      "change_rate": 8.56,
-      "three_month_return": -40.0294,
-      "volume": 80469
+      "code": "253160",
+      "name": "PLUS 200선물인버스2X",
+      "price": 242.0,
+      "change_rate": 7.08,
+      "three_month_return": 41.25,
+      "volume": 1386113
     }
   ]
 }

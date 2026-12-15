@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-14T08:04:26.600481+00:00",
+  "generated_at": "2026-12-15T05:25:06.712508+00:00",
   "items": [
+    {
+      "stock": "NAVER",
+      "title": "1조 원 물류 투자, 커머스 성장의 지속성을 높인다",
+      "firm": "IBK투자증권",
+      "date": "2026.12.15",
+      "link": "https://finance.naver.com/research/company_read.naver?nid=98775&page=1"
+    },
     {
       "stock": "삼성전자",
       "title": "4Q26 실적 기대치 하회 예상",
@@ -63,13 +70,6 @@
       "firm": "SK증권",
       "date": "2026.11.13",
       "link": "https://finance.naver.com/research/company_read.naver?nid=98170&page=1"
-    },
-    {
-      "stock": "NAVER",
-      "title": "무거워진 AI팩토리의 어깨",
-      "firm": "유진투자증권",
-      "date": "2026.11.13",
-      "link": "https://finance.naver.com/research/company_read.naver?nid=98156&page=1"
     }
   ]
 }
