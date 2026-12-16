@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-15T05:25:00.078367+00:00",
+  "generated_at": "2026-12-16T01:25:34.675869+00:00",
   "items": [
     {
       "code": "0197X0",
       "name": "SOL SK하이닉스선물단일종목인버스2X",
-      "price": 8860.0,
-      "change_rate": 9.25,
-      "three_month_return": 22.7857,
-      "volume": 14477422
-    },
-    {
-      "code": "252420",
-      "name": "RISE 200선물인버스2X",
-      "price": 127.0,
-      "change_rate": 7.63,
-      "three_month_return": 42.1686,
-      "volume": 1358168
+      "price": 9140.0,
+      "change_rate": 6.65,
+      "three_month_return": 28.2934,
+      "volume": 6421261
     },
     {
       "code": "252670",
       "name": "KODEX 200선물인버스2X",
-      "price": 120.0,
-      "change_rate": 7.14,
-      "three_month_return": 43.5897,
-      "volume": 6390998859
+      "price": 124.0,
+      "change_rate": 5.98,
+      "three_month_return": 46.25,
+      "volume": 3218476244
     },
     {
-      "code": "253160",
-      "name": "PLUS 200선물인버스2X",
-      "price": 242.0,
-      "change_rate": 7.08,
-      "three_month_return": 41.25,
-      "volume": 1386113
+      "code": "252710",
+      "name": "TIGER 200선물인버스2X",
+      "price": 135.0,
+      "change_rate": 5.47,
+      "three_month_return": 45.4545,
+      "volume": 93577092
+    },
+    {
+      "code": "0193L0",
+      "name": "PLUS 삼성전자선물단일종목인버스2X",
+      "price": 15640.0,
+      "change_rate": 5.18,
+      "three_month_return": 48.3291,
+      "volume": 136416
     }
   ]
 }
