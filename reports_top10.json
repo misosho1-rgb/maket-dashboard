@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-16T21:27:28.120597+00:00",
+  "generated_at": "2026-12-17T01:51:39.551986+00:00",
   "items": [
+    {
+      "stock": "삼성전자",
+      "title": "4Q26 Pre: 스팟 가격 너머의 투자포인트",
+      "firm": "DS투자증권",
+      "date": "2026.12.17",
+      "link": "https://finance.naver.com/research/company_read.naver?nid=98824&page=1"
+    },
+    {
+      "stock": "삼성전자",
+      "title": "B2C 수요 둔화는 선반영. 주주환원 정책 기대",
+      "firm": "하나증권",
+      "date": "2026.12.17",
+      "link": "https://finance.naver.com/research/company_read.naver?nid=98822&page=1"
+    },
+    {
+      "stock": "NAVER",
+      "title": "버드, 날개를 달아줘",
+      "firm": "하나증권",
+      "date": "2026.12.17",
+      "link": "https://finance.naver.com/research/company_read.naver?nid=98821&page=1"
+    },
     {
       "stock": "NAVER",
       "title": "1조 원 물류 투자, 커머스 성장의 지속성을 높인다",
@@ -49,27 +70,6 @@
       "firm": "하나증권",
       "date": "2026.11.18",
       "link": "https://finance.naver.com/research/company_read.naver?nid=98340&page=1"
-    },
-    {
-      "stock": "NAVER",
-      "title": "AI에 의한 위협, AI를 통한 기회",
-      "firm": "신한투자증권",
-      "date": "2026.11.16",
-      "link": "https://finance.naver.com/research/company_read.naver?nid=98219&page=1"
-    },
-    {
-      "stock": "NAVER",
-      "title": "AI 수요를 믿는다면 흔들릴 필요 없다",
-      "firm": "하나증권",
-      "date": "2026.11.13",
-      "link": "https://finance.naver.com/research/company_read.naver?nid=98176&page=1"
-    },
-    {
-      "stock": "NAVER",
-      "title": "성장 잠재력은 확인, 수익성은 숙제",
-      "firm": "SK증권",
-      "date": "2026.11.13",
-      "link": "https://finance.naver.com/research/company_read.naver?nid=98170&page=1"
     }
   ]
 }

@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-16T21:27:21.768940+00:00",
+  "generated_at": "2026-12-17T01:51:31.714379+00:00",
   "items": [
     {
-      "code": "494310",
-      "name": "KODEX 반도체레버리지",
-      "price": 30880.0,
-      "change_rate": 5.84,
-      "three_month_return": -59.5438,
-      "volume": 9464762
+      "code": "423920",
+      "name": "TIGER 미국필라델피아반도체레버리지(합성)",
+      "price": 42985.0,
+      "change_rate": 9.75,
+      "three_month_return": -46.1367,
+      "volume": 163109
     },
     {
-      "code": "0194T0",
-      "name": "ACE SK하이닉스단일종목레버리지",
-      "price": 3535.0,
-      "change_rate": 5.52,
-      "three_month_return": -60.1191,
-      "volume": 52759
+      "code": "0238F0",
+      "name": "KODEX 미국AI메모리TOP2플러스",
+      "price": 7075.0,
+      "change_rate": 8.93,
+      "three_month_return": -32.0962,
+      "volume": 90477
     },
     {
-      "code": "476260",
-      "name": "HANARO 반도체핵심공정주도주",
-      "price": 8870.0,
-      "change_rate": 5.16,
-      "three_month_return": -28.6078,
-      "volume": 635037
+      "code": "0181B0",
+      "name": "HANARO 미국AI메모리반도체TOP4+",
+      "price": 6530.0,
+      "change_rate": 8.29,
+      "three_month_return": -33.0373,
+      "volume": 40584
     },
     {
-      "code": "0197W0",
-      "name": "SOL SK하이닉스단일종목레버리지",
-      "price": 3420.0,
-      "change_rate": 5.07,
-      "three_month_return": -60.2565,
-      "volume": 342467
+      "code": "0198D0",
+      "name": "1Q SK하이닉스선물단일종목레버리지",
+      "price": 3875.0,
+      "change_rate": 7.19,
+      "three_month_return": -62.0074,
+      "volume": 14565
     }
   ]
 }
