@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-17T22:56:35.399684+00:00",
+  "generated_at": "2026-12-18T01:53:23.055827+00:00",
   "items": [
+    {
+      "code": "0080Y0",
+      "name": "SOL 조선TOP3플러스레버리지",
+      "price": 3825.0,
+      "change_rate": 8.97,
+      "three_month_return": -59.9316,
+      "volume": 1433201
+    },
+    {
+      "code": "407830",
+      "name": "에셋플러스 글로벌플랫폼액티브",
+      "price": 13270.0,
+      "change_rate": 8.59,
+      "three_month_return": -13.5174,
+      "volume": 898
+    },
     {
       "code": "423920",
       "name": "TIGER 미국필라델피아반도체레버리지(합성)",
-      "price": 43700.0,
-      "change_rate": 11.58,
-      "three_month_return": -46.1367,
-      "volume": 310551
+      "price": 46730.0,
+      "change_rate": 6.93,
+      "three_month_return": -41.844,
+      "volume": 106074
     },
     {
-      "code": "0238F0",
-      "name": "KODEX 미국AI메모리TOP2플러스",
-      "price": 7110.0,
-      "change_rate": 9.47,
-      "three_month_return": -32.0962,
-      "volume": 211808
-    },
-    {
-      "code": "0181B0",
-      "name": "HANARO 미국AI메모리반도체TOP4+",
-      "price": 6600.0,
-      "change_rate": 9.45,
-      "three_month_return": -33.0373,
-      "volume": 156437
-    },
-    {
-      "code": "494310",
-      "name": "KODEX 반도체레버리지",
-      "price": 33545.0,
-      "change_rate": 8.63,
-      "three_month_return": -60.1034,
-      "volume": 7428803
+      "code": "0221Z0",
+      "name": "ACE K바이오코스닥액티브",
+      "price": 10000.0,
+      "change_rate": 5.76,
+      "three_month_return": 0.4782,
+      "volume": 87180
     }
   ]
 }
