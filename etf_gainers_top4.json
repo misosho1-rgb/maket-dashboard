@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T22:56:17.996855+00:00",
+  "generated_at": "2026-12-19T01:49:19.202849+00:00",
   "items": [
     {
       "code": "0080Y0",
       "name": "SOL 조선TOP3플러스레버리지",
       "price": 3800.0,
       "change_rate": 8.26,
-      "three_month_return": -59.9316,
+      "three_month_return": -55.4775,
       "volume": 1916907
     },
     {
@@ -14,7 +14,7 @@
       "name": "TIGER 미국필라델피아반도체레버리지(합성)",
       "price": 46730.0,
       "change_rate": 6.93,
-      "three_month_return": -41.844,
+      "three_month_return": -41.7435,
       "volume": 171281
     },
     {
@@ -22,7 +22,7 @@
       "name": "ACE K바이오코스닥액티브",
       "price": 9965.0,
       "change_rate": 5.39,
-      "three_month_return": 0.4782,
+      "three_month_return": 8.9071,
       "volume": 152780
     },
     {
@@ -30,7 +30,7 @@
       "name": "UNICORN K바이오액티브",
       "price": 5830.0,
       "change_rate": 5.23,
-      "three_month_return": 1.4652,
+      "three_month_return": 10.0,
       "volume": 68780
     }
   ]

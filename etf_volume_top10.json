@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T22:56:17.996855+00:00",
+  "generated_at": "2026-12-19T01:49:19.202849+00:00",
   "items": [
     {
       "code": "252670",
       "name": "KODEX 200선물인버스2X",
       "price": 110.0,
       "change_rate": 0.0,
-      "three_month_return": 42.8571,
+      "three_month_return": 52.7777,
       "volume": 6228183117
     },
     {
@@ -14,7 +14,7 @@
       "name": "KODEX 인버스",
       "price": 1283.0,
       "change_rate": 0.08,
-      "three_month_return": 24.466,
+      "three_month_return": 28.3,
       "volume": 798506382
     },
     {
@@ -22,7 +22,7 @@
       "name": "TIGER 200선물인버스2X",
       "price": 121.0,
       "change_rate": 0.83,
-      "three_month_return": 41.1764,
+      "three_month_return": 51.25,
       "volume": 162783346
     },
     {
@@ -30,7 +30,7 @@
       "name": "KODEX 코스닥150레버리지",
       "price": 4560.0,
       "change_rate": 0.66,
-      "three_month_return": -31.982,
+      "three_month_return": -31.8895,
       "volume": 123219072
     },
     {
@@ -38,7 +38,7 @@
       "name": "KODEX 2차전지산업레버리지",
       "price": 742.0,
       "change_rate": -0.67,
-      "three_month_return": -27.0508,
+      "three_month_return": -27.7508,
       "volume": 76326540
     },
     {
@@ -46,7 +46,7 @@
       "name": "KODEX 코스닥150선물인버스",
       "price": 2590.0,
       "change_rate": -0.38,
-      "three_month_return": 6.3394,
+      "three_month_return": 6.1475,
       "volume": 49646390
     },
     {
@@ -54,7 +54,7 @@
       "name": "KODEX 코스닥150",
       "price": 12000.0,
       "change_rate": 0.5,
-      "three_month_return": -13.4783,
+      "three_month_return": -13.2322,
       "volume": 34274132
     },
     {
@@ -62,7 +62,7 @@
       "name": "TIGER 미국S&P500",
       "price": 23790.0,
       "change_rate": 1.54,
-      "three_month_return": -9.8641,
+      "three_month_return": -9.2627,
       "volume": 32332583
     },
     {
@@ -70,7 +70,7 @@
       "name": "KODEX 미국S&P500",
       "price": 21575.0,
       "change_rate": 1.6,
-      "three_month_return": -9.9189,
+      "three_month_return": -9.2238,
       "volume": 29307543
     },
     {
@@ -78,7 +78,7 @@
       "name": "KODEX SK하이닉스단일종목레버리지",
       "price": 4325.0,
       "change_rate": -0.57,
-      "three_month_return": -58.6109,
+      "three_month_return": -63.0816,
       "volume": 26989345
     }
   ]
