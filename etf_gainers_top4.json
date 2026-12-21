@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-21T17:04:05.413408+00:00",
+  "generated_at": "2026-12-21T23:42:58.679534+00:00",
   "items": [
     {
-      "code": "0023A0",
-      "name": "SOL 미국양자컴퓨팅TOP10",
-      "price": 21295.0,
-      "change_rate": 14.58,
-      "three_month_return": -24.9243,
-      "volume": 595549
+      "code": "069500",
+      "name": "KODEX 200",
+      "price": 82410.0,
+      "change_rate": 0.0,
+      "three_month_return": -26.6248,
+      "volume": 0
     },
     {
-      "code": "0023B0",
-      "name": "PLUS 미국양자컴퓨팅TOP10",
-      "price": 13240.0,
-      "change_rate": 12.97,
-      "three_month_return": -29.2698,
-      "volume": 43256
+      "code": "360750",
+      "name": "TIGER 미국S&P500",
+      "price": 24230.0,
+      "change_rate": 0.0,
+      "three_month_return": -9.2627,
+      "volume": 0
     },
     {
-      "code": "0100K0",
-      "name": "KODEX 방산TOP10레버리지",
-      "price": 2665.0,
-      "change_rate": 12.45,
-      "three_month_return": -63.0554,
-      "volume": 699311
+      "code": "488770",
+      "name": "KODEX 머니마켓액티브",
+      "price": 102775.0,
+      "change_rate": 0.0,
+      "three_month_return": 0.9312,
+      "volume": 0
     },
     {
-      "code": "0198B0",
-      "name": "1Q 삼성전자선물단일종목레버리지",
-      "price": 5125.0,
-      "change_rate": 11.66,
-      "three_month_return": -58.7972,
-      "volume": 8081
+      "code": "133690",
+      "name": "TIGER 미국나스닥100",
+      "price": 165150.0,
+      "change_rate": 0.0,
+      "three_month_return": -11.1874,
+      "volume": 0
     }
   ]
 }
