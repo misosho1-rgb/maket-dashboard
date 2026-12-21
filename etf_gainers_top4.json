@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-20T22:10:22.038368+00:00",
+  "generated_at": "2026-12-21T01:24:16.794600+00:00",
   "items": [
     {
-      "code": "0080Y0",
-      "name": "SOL 조선TOP3플러스레버리지",
-      "price": 3800.0,
-      "change_rate": 8.26,
-      "three_month_return": -55.4775,
-      "volume": 1916907
+      "code": "0023B0",
+      "name": "PLUS 미국양자컴퓨팅TOP10",
+      "price": 13065.0,
+      "change_rate": 11.48,
+      "three_month_return": -29.2698,
+      "volume": 30293
     },
     {
-      "code": "423920",
-      "name": "TIGER 미국필라델피아반도체레버리지(합성)",
-      "price": 46730.0,
-      "change_rate": 6.93,
-      "three_month_return": -41.7435,
-      "volume": 171281
+      "code": "0023A0",
+      "name": "SOL 미국양자컴퓨팅TOP10",
+      "price": 20640.0,
+      "change_rate": 11.06,
+      "three_month_return": -24.9243,
+      "volume": 230258
     },
     {
-      "code": "0221Z0",
-      "name": "ACE K바이오코스닥액티브",
-      "price": 9965.0,
-      "change_rate": 5.39,
-      "three_month_return": 8.9071,
-      "volume": 152780
+      "code": "0144M0",
+      "name": "KODEX 미국드론UAM TOP10",
+      "price": 4650.0,
+      "change_rate": 9.41,
+      "three_month_return": -36.6617,
+      "volume": 13714
     },
     {
-      "code": "0184V0",
-      "name": "UNICORN K바이오액티브",
-      "price": 5830.0,
-      "change_rate": 5.23,
-      "three_month_return": 10.0,
-      "volume": 68780
+      "code": "0167Z0",
+      "name": "KODEX 미국우주항공",
+      "price": 6005.0,
+      "change_rate": 9.18,
+      "three_month_return": -29.6226,
+      "volume": 248736
     }
   ]
 }
