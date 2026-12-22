@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-21T23:42:58.679534+00:00",
+  "generated_at": "2026-12-22T04:49:25.350926+00:00",
   "items": [
     {
-      "code": "069500",
-      "name": "KODEX 200",
-      "price": 82410.0,
-      "change_rate": 0.0,
-      "three_month_return": -26.6248,
-      "volume": 0
+      "code": "0197X0",
+      "name": "SOL SK하이닉스선물단일종목인버스2X",
+      "price": 8065.0,
+      "change_rate": 10.18,
+      "three_month_return": 35.807,
+      "volume": 9965223
     },
     {
-      "code": "360750",
-      "name": "TIGER 미국S&P500",
-      "price": 24230.0,
-      "change_rate": 0.0,
-      "three_month_return": -9.2627,
-      "volume": 0
+      "code": "0100K0",
+      "name": "KODEX 방산TOP10레버리지",
+      "price": 2860.0,
+      "change_rate": 7.32,
+      "three_month_return": -56.9467,
+      "volume": 1479494
     },
     {
-      "code": "488770",
-      "name": "KODEX 머니마켓액티브",
-      "price": 102775.0,
-      "change_rate": 0.0,
-      "three_month_return": 0.9312,
-      "volume": 0
+      "code": "0193L0",
+      "name": "PLUS 삼성전자선물단일종목인버스2X",
+      "price": 13475.0,
+      "change_rate": 7.07,
+      "three_month_return": 54.4171,
+      "volume": 97952
     },
     {
-      "code": "133690",
-      "name": "TIGER 미국나스닥100",
-      "price": 165150.0,
-      "change_rate": 0.0,
-      "three_month_return": -11.1874,
-      "volume": 0
+      "code": "252420",
+      "name": "RISE 200선물인버스2X",
+      "price": 115.0,
+      "change_rate": 5.5,
+      "three_month_return": 47.2972,
+      "volume": 672408
     }
   ]
 }
