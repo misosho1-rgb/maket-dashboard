@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-23T06:20:33.184037+00:00",
+  "generated_at": "2026-12-23T14:08:43.871094+00:00",
   "items": [
     {
       "code": "0091P0",
       "name": "TIGER 코리아원자력",
-      "price": 12215.0,
-      "change_rate": 6.45,
+      "price": 12220.0,
+      "change_rate": 6.49,
       "three_month_return": -37.7205,
-      "volume": 3395252
-    },
-    {
-      "code": "0098F0",
-      "name": "KODEX 원자력SMR",
-      "price": 11510.0,
-      "change_rate": 6.38,
-      "three_month_return": -36.2968,
-      "volume": 2651576
+      "volume": 3403023
     },
     {
       "code": "433500",
       "name": "ACE 원자력TOP10",
-      "price": 40300.0,
-      "change_rate": 6.25,
+      "price": 40380.0,
+      "change_rate": 6.46,
       "three_month_return": -37.9773,
-      "volume": 100456
+      "volume": 100916
+    },
+    {
+      "code": "0098F0",
+      "name": "KODEX 원자력SMR",
+      "price": 11480.0,
+      "change_rate": 6.1,
+      "three_month_return": -36.2968,
+      "volume": 2653215
     },
     {
       "code": "0092B0",
       "name": "SOL 한국원자력SMR",
-      "price": 11550.0,
-      "change_rate": 5.67,
+      "price": 11555.0,
+      "change_rate": 5.72,
       "three_month_return": -34.7073,
-      "volume": 115930
+      "volume": 116000
     }
   ]
 }
