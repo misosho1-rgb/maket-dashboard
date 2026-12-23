@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-23T00:03:13.514585+00:00",
+  "generated_at": "2026-12-23T06:20:33.184037+00:00",
   "items": [
     {
-      "code": "464920",
-      "name": "PLUS 일본반도체소부장",
-      "price": 20565.0,
-      "change_rate": 5.68,
-      "three_month_return": -15.2255,
-      "volume": 102
+      "code": "0091P0",
+      "name": "TIGER 코리아원자력",
+      "price": 12215.0,
+      "change_rate": 6.45,
+      "three_month_return": -37.7205,
+      "volume": 3395252
     },
     {
-      "code": "139240",
-      "name": "TIGER 200 철강소재",
-      "price": 9515.0,
-      "change_rate": 4.16,
-      "three_month_return": -18.3537,
-      "volume": 9183
+      "code": "0098F0",
+      "name": "KODEX 원자력SMR",
+      "price": 11510.0,
+      "change_rate": 6.38,
+      "three_month_return": -36.2968,
+      "volume": 2651576
     },
     {
-      "code": "0194N0",
-      "name": "KIWOOM 삼성전자선물단일종목레버리지",
-      "price": 4780.0,
-      "change_rate": 4.14,
-      "three_month_return": -62.3699,
-      "volume": 4781
+      "code": "433500",
+      "name": "ACE 원자력TOP10",
+      "price": 40300.0,
+      "change_rate": 6.25,
+      "three_month_return": -37.9773,
+      "volume": 100456
     },
     {
-      "code": "130680",
-      "name": "TIGER 원유선물Enhanced(H)",
-      "price": 7440.0,
-      "change_rate": 3.62,
-      "three_month_return": -9.8557,
-      "volume": 3948
+      "code": "0092B0",
+      "name": "SOL 한국원자력SMR",
+      "price": 11550.0,
+      "change_rate": 5.67,
+      "three_month_return": -34.7073,
+      "volume": 115930
     }
   ]
 }
