@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-24T00:33:29.842954+00:00",
+  "generated_at": "2026-12-24T06:54:03.300502+00:00",
   "items": [
     {
-      "code": "423920",
-      "name": "TIGER 미국필라델피아반도체레버리지(합성)",
-      "price": 45075.0,
-      "change_rate": 5.46,
-      "three_month_return": -52.8238,
-      "volume": 17502
+      "code": "0048K0",
+      "name": "KODEX 차이나휴머노이드로봇",
+      "price": 8055.0,
+      "change_rate": 7.19,
+      "three_month_return": -5.224,
+      "volume": 991953
     },
     {
-      "code": "466930",
-      "name": "SOL 자동차TOP3플러스",
-      "price": 22550.0,
-      "change_rate": 4.69,
-      "three_month_return": -7.2951,
-      "volume": 224998
+      "code": "0053L0",
+      "name": "TIGER 차이나휴머노이드로봇",
+      "price": 9145.0,
+      "change_rate": 6.4,
+      "three_month_return": -4.8155,
+      "volume": 745562
     },
     {
-      "code": "0190C0",
-      "name": "RISE 현대차고정피지컬AI",
-      "price": 7760.0,
-      "change_rate": 4.58,
-      "three_month_return": -2.0093,
-      "volume": 775690
+      "code": "334690",
+      "name": "RISE 팔라듐선물(H)",
+      "price": 4195.0,
+      "change_rate": 5.4,
+      "three_month_return": -31.8494,
+      "volume": 16449
     },
     {
-      "code": "0127R0",
-      "name": "RISE 미국AI클라우드인프라",
-      "price": 10030.0,
-      "change_rate": 4.48,
-      "three_month_return": -43.9089,
-      "volume": 3066
+      "code": "0271B0",
+      "name": "TIGER 글로벌LLM액티브",
+      "price": 13670.0,
+      "change_rate": 5.11,
+      "three_month_return": 0.0,
+      "volume": 804000
     }
   ]
 }
