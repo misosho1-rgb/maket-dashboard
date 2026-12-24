@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-23T20:01:52.436629+00:00",
+  "generated_at": "2026-12-24T00:33:29.842954+00:00",
   "items": [
     {
-      "code": "0091P0",
-      "name": "TIGER 코리아원자력",
-      "price": 12220.0,
-      "change_rate": 6.49,
-      "three_month_return": -37.7205,
-      "volume": 3403023
+      "code": "423920",
+      "name": "TIGER 미국필라델피아반도체레버리지(합성)",
+      "price": 45075.0,
+      "change_rate": 5.46,
+      "three_month_return": -52.8238,
+      "volume": 17502
     },
     {
-      "code": "433500",
-      "name": "ACE 원자력TOP10",
-      "price": 40380.0,
-      "change_rate": 6.46,
-      "three_month_return": -37.9773,
-      "volume": 100916
+      "code": "466930",
+      "name": "SOL 자동차TOP3플러스",
+      "price": 22550.0,
+      "change_rate": 4.69,
+      "three_month_return": -7.2951,
+      "volume": 224998
     },
     {
-      "code": "0098F0",
-      "name": "KODEX 원자력SMR",
-      "price": 11480.0,
-      "change_rate": 6.1,
-      "three_month_return": -36.2968,
-      "volume": 2653215
+      "code": "0190C0",
+      "name": "RISE 현대차고정피지컬AI",
+      "price": 7760.0,
+      "change_rate": 4.58,
+      "three_month_return": -2.0093,
+      "volume": 775690
     },
     {
-      "code": "0092B0",
-      "name": "SOL 한국원자력SMR",
-      "price": 11555.0,
-      "change_rate": 5.72,
-      "three_month_return": -34.7073,
-      "volume": 116000
+      "code": "0127R0",
+      "name": "RISE 미국AI클라우드인프라",
+      "price": 10030.0,
+      "change_rate": 4.48,
+      "three_month_return": -43.9089,
+      "volume": 3066
     }
   ]
 }
