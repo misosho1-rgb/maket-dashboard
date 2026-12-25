@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T20:22:11.918992+00:00",
+  "generated_at": "2026-12-25T00:27:23.163138+00:00",
   "items": [
     {
       "code": "252670",
       "name": "KODEX 200선물인버스2X",
       "price": 105.0,
       "change_rate": -2.78,
-      "three_month_return": 61.194,
+      "three_month_return": 56.7164,
       "volume": 4488163474
     },
     {
@@ -14,7 +14,7 @@
       "name": "KODEX 인버스",
       "price": 1258.0,
       "change_rate": -0.94,
-      "three_month_return": 31.4699,
+      "three_month_return": 30.2277,
       "volume": 534747615
     },
     {
@@ -22,7 +22,7 @@
       "name": "TIGER 200선물인버스2X",
       "price": 115.0,
       "change_rate": -2.54,
-      "three_month_return": 59.4594,
+      "three_month_return": 55.4054,
       "volume": 112037001
     },
     {
@@ -30,7 +30,7 @@
       "name": "KODEX 코스닥150레버리지",
       "price": 4345.0,
       "change_rate": -1.03,
-      "three_month_return": -37.1061,
+      "three_month_return": -37.7508,
       "volume": 74390464
     },
     {
@@ -38,7 +38,7 @@
       "name": "KODEX 2차전지산업레버리지",
       "price": 683.0,
       "change_rate": -2.43,
-      "three_month_return": -28.5715,
+      "three_month_return": -30.3062,
       "volume": 48498214
     },
     {
@@ -46,7 +46,7 @@
       "name": "KODEX 코스닥150선물인버스",
       "price": 2650.0,
       "change_rate": 0.38,
-      "three_month_return": 10.6918,
+      "three_month_return": 11.1111,
       "volume": 27091443
     },
     {
@@ -54,7 +54,7 @@
       "name": "KODEX SK하이닉스단일종목레버리지",
       "price": 4020.0,
       "change_rate": -0.37,
-      "three_month_return": -65.9925,
+      "three_month_return": -66.1189,
       "volume": 24418998
     },
     {
@@ -62,7 +62,7 @@
       "name": "KODEX 코스닥150",
       "price": 11690.0,
       "change_rate": -0.55,
-      "three_month_return": -16.9258,
+      "three_month_return": -17.3852,
       "volume": 21813745
     },
     {
@@ -70,7 +70,7 @@
       "name": "KODEX 레버리지",
       "price": 55385.0,
       "change_rate": 1.98,
-      "three_month_return": -53.5713,
+      "three_month_return": -52.6523,
       "volume": 20588120
     },
     {
@@ -78,7 +78,7 @@
       "name": "TIGER 미국S&P500",
       "price": 24500.0,
       "change_rate": 1.01,
-      "three_month_return": -7.2067,
+      "three_month_return": -6.2694,
       "volume": 16992189
     }
   ]

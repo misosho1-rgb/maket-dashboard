@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T20:22:11.918992+00:00",
+  "generated_at": "2026-12-25T00:27:23.163138+00:00",
   "items": [
     {
       "code": "0048K0",
       "name": "KODEX 차이나휴머노이드로봇",
       "price": 8055.0,
       "change_rate": 7.19,
-      "three_month_return": -5.224,
+      "three_month_return": 1.5863,
       "volume": 991954
     },
     {
@@ -14,7 +14,7 @@
       "name": "TIGER 차이나휴머노이드로봇",
       "price": 9145.0,
       "change_rate": 6.4,
-      "three_month_return": -4.8155,
+      "three_month_return": 1.2754,
       "volume": 745571
     },
     {
@@ -22,7 +22,7 @@
       "name": "RISE 팔라듐선물(H)",
       "price": 4195.0,
       "change_rate": 5.4,
-      "three_month_return": -31.8494,
+      "three_month_return": -28.1679,
       "volume": 16449
     },
     {
