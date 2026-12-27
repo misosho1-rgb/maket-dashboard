@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-27T00:13:49.859255+00:00",
+  "generated_at": "2026-12-27T06:10:43.461026+00:00",
   "count": 10,
   "articles": [
+    {
+      "title": "베네수엘라·이란 이어 쿠바까지?…트럼프 군사행동 시사에 초당적 반발",
+      "link": "https://www.newsis.com/view/NISX20261227_0003924654",
+      "source": "서울신문 - 국제",
+      "published_at": "2026-12-27T11:03:45+00:00"
+    },
+    {
+      "title": "한미 정상회담 후폭풍… 1월 301조 관세 분수령 오나",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3460881",
+      "source": "시사저널 - 경제",
+      "published_at": "2026-12-27T09:00:00+00:00"
+    },
+    {
+      "title": "트럼프 군사행동 시사에… 쿠바 대통령 “美에 항복 없을 것”",
+      "link": "https://www.chosun.com/international/international_general/2026/12/27/GY4WMZDFGBRTONDGGVSTMMLBGI/",
+      "source": "서울신문 - 국제",
+      "published_at": "2026-12-27T02:32:23+00:00"
+    },
+    {
+      "title": "이란 \"美 공격 재개 땐 중동 내 미국 AI 시설 파괴할 것\"",
+      "link": "https://www.newsis.com/view/NISX20261226_0003924489",
+      "source": "서울신문 - 국제",
+      "published_at": "2026-12-26T21:48:33+00:00"
+    },
+    {
+      "title": "트럼프, 성탄 전야 어린이들과 통화…“미국은 모두에게 존중받아”",
+      "link": "https://www.donga.com/news/Inter/article/all/20261226/135269317/1",
+      "source": "서울신문 - 국제",
+      "published_at": "2026-12-26T20:46:29+00:00"
+    },
+    {
+      "title": "트럼프, 성탄 전야 어린이들과 통화…\"미국은 모두에게 존중받아\"",
+      "link": "https://www.newsis.com/view/NISX20261226_0003924458",
+      "source": "서울신문 - 국제",
+      "published_at": "2026-12-26T20:03:14+00:00"
+    },
+    {
+      "title": "북한 해커들, 미국 AI 동원해 얼굴 도용···가상자산 5300억원 탈취",
+      "link": "https://www.khan.co.kr/article/202612261627001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+      "source": "서울신문 - 국제",
+      "published_at": "2026-12-26T16:27:00+00:00"
+    },
     {
       "title": "미국 본토 아닌 바로 ‘우리 서해’였다…미군 레이더망에 잡힌 육각별 UAP",
       "link": "https://www.seoul.co.kr/news/newsView.php?id=20261226500008",
@@ -19,48 +61,6 @@
       "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286143",
       "source": "서울신문 - 국제",
       "published_at": "2026-12-26T07:38:12+00:00"
-    },
-    {
-      "title": "미국 코스트코서 모공패드 사고…올리브영선 두피 검사까지",
-      "link": "https://www.segye.com/newsView/20261226500838",
-      "source": "시사저널 - 경제",
-      "published_at": "2026-12-26T07:30:00+00:00"
-    },
-    {
-      "title": "트럼프, 성탄절에도 강경 이민정책 고수… 중간선거 패배는 남 탓",
-      "link": "https://www.newscj.com/news/articleView.html?idxno=3460749",
-      "source": "서울신문 - 국제",
-      "published_at": "2026-12-26T06:41:02+00:00"
-    },
-    {
-      "title": "[서울데이터랩]미국 증시, 성탄 전 거래일 일제히 상승 마감…반도체는 차별화",
-      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261226500003",
-      "source": "시사저널 - 경제",
-      "published_at": "2026-12-26T06:28:09+00:00"
-    },
-    {
-      "title": "‘마두로 다음은 쿠바?’…군사행동 저울질하는 트럼프의 딜레마 [美슐랭]",
-      "link": "https://www.segye.com/newsView/20261225503603",
-      "source": "서울신문 - 국제",
-      "published_at": "2026-12-26T05:55:06+00:00"
-    },
-    {
-      "title": "트럼프, 성탄절에도 불법 이민자 비난…중간선거 참패 책임 부인",
-      "link": "https://www.donga.com/news/Inter/article/all/20261226/135268637/1",
-      "source": "서울신문 - 국제",
-      "published_at": "2026-12-26T02:29:00+00:00"
-    },
-    {
-      "title": "트럼프, 성탄절에도 불법 이민자 비난…중간선거 참패 책임 부인(종합)",
-      "link": "https://www.newsis.com/view/NISX20261226_0003924161",
-      "source": "서울신문 - 국제",
-      "published_at": "2026-12-26T02:13:44+00:00"
-    },
-    {
-      "title": "트럼프, 의회 압박에 ‘거부권’ 접어… 中 “무역질서 파괴 단호 대응”",
-      "link": "https://www.donga.com/news/Inter/article/all/20261226/135268479/2",
-      "source": "서울신문 - 국제",
-      "published_at": "2026-12-26T01:40:00+00:00"
     }
   ]
 }
