@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-28T21:15:28.189499+00:00",
+  "generated_at": "2026-12-29T03:49:11.340082+00:00",
   "items": [
+    {
+      "stock": "삼성전자",
+      "title": "4Q26 Preview 눈높이를 낮춰도 역대 최대 실적",
+      "firm": "교보증권",
+      "date": "2026.12.29",
+      "link": "https://finance.naver.com/research/company_read.naver?nid=98946&page=1"
+    },
     {
       "stock": "삼성전자",
       "title": "타이밍보다는 밸류에이션으로 접근",
@@ -63,13 +70,6 @@
       "firm": "IBK투자증권",
       "date": "2026.12.15",
       "link": "https://finance.naver.com/research/company_read.naver?nid=98775&page=1"
-    },
-    {
-      "stock": "삼성전자",
-      "title": "4Q26 실적 기대치 하회 예상",
-      "firm": "키움증권",
-      "date": "2026.12.14",
-      "link": "https://finance.naver.com/research/company_read.naver?nid=98746&page=1"
     }
   ]
 }
