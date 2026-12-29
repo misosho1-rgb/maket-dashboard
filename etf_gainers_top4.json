@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-29T03:49:03.288120+00:00",
+  "generated_at": "2026-12-29T11:50:02.361364+00:00",
   "items": [
+    {
+      "code": "457990",
+      "name": "PLUS 태양광&ESS",
+      "price": 32825.0,
+      "change_rate": 13.86,
+      "three_month_return": -20.48,
+      "volume": 787577
+    },
     {
       "code": "0100K0",
       "name": "KODEX 방산TOP10레버리지",
-      "price": 3185.0,
-      "change_rate": 11.75,
+      "price": 3230.0,
+      "change_rate": 13.33,
       "three_month_return": -51.3237,
-      "volume": 398844
+      "volume": 844135
     },
     {
       "code": "0104G0",
       "name": "PLUS K방산레버리지",
-      "price": 2720.0,
-      "change_rate": 11.7,
+      "price": 2745.0,
+      "change_rate": 12.73,
       "three_month_return": -54.4435,
-      "volume": 41537
+      "volume": 87933
     },
     {
       "code": "0207G0",
       "name": "SOL 우주항공밸류체인",
-      "price": 9615.0,
-      "change_rate": 11.41,
+      "price": 9690.0,
+      "change_rate": 12.28,
       "three_month_return": 18.3002,
-      "volume": 322678
-    },
-    {
-      "code": "457990",
-      "name": "PLUS 태양광&ESS",
-      "price": 31840.0,
-      "change_rate": 10.44,
-      "three_month_return": -20.48,
-      "volume": 519510
+      "volume": 621356
     }
   ]
 }
