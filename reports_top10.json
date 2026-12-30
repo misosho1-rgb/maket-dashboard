@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-29T19:22:10.975063+00:00",
+  "generated_at": "2026-12-30T00:52:35.337297+00:00",
   "items": [
+    {
+      "stock": "삼성전자",
+      "title": "약세 시나리오를 선반영한 주가",
+      "firm": "신한투자증권",
+      "date": "2026.12.30",
+      "link": "https://finance.naver.com/research/company_read.naver?nid=98965&page=1"
+    },
+    {
+      "stock": "SK하이닉스",
+      "title": "다시 한 번 언급될 Sold-out",
+      "firm": "신한투자증권",
+      "date": "2026.12.30",
+      "link": "https://finance.naver.com/research/company_read.naver?nid=98964&page=1"
+    },
     {
       "stock": "삼성전자",
       "title": "4Q26 Preview 눈높이를 낮춰도 역대 최대 실적",
@@ -51,25 +65,11 @@
       "link": "https://finance.naver.com/research/company_read.naver?nid=98824&page=1"
     },
     {
-      "stock": "삼성전자",
-      "title": "B2C 수요 둔화는 선반영. 주주환원 정책 기대",
-      "firm": "하나증권",
-      "date": "2026.12.17",
-      "link": "https://finance.naver.com/research/company_read.naver?nid=98822&page=1"
-    },
-    {
       "stock": "NAVER",
       "title": "버드, 날개를 달아줘",
       "firm": "하나증권",
       "date": "2026.12.17",
       "link": "https://finance.naver.com/research/company_read.naver?nid=98821&page=1"
-    },
-    {
-      "stock": "NAVER",
-      "title": "1조 원 물류 투자, 커머스 성장의 지속성을 높인다",
-      "firm": "IBK투자증권",
-      "date": "2026.12.15",
-      "link": "https://finance.naver.com/research/company_read.naver?nid=98775&page=1"
     }
   ]
 }
