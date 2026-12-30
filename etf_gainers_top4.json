@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-30T00:52:27.138883+00:00",
+  "generated_at": "2026-12-30T07:28:53.333522+00:00",
   "items": [
-    {
-      "code": "0197X0",
-      "name": "SOL SK하이닉스선물단일종목인버스2X",
-      "price": 8955.0,
-      "change_rate": 7.76,
-      "three_month_return": 38.6155,
-      "volume": 1835131
-    },
     {
       "code": "462330",
       "name": "KODEX 2차전지산업레버리지",
-      "price": 824.0,
-      "change_rate": 7.29,
+      "price": 829.0,
+      "change_rate": 7.94,
       "three_month_return": -20.4146,
-      "volume": 62252917
+      "volume": 132169687
     },
     {
-      "code": "412570",
-      "name": "TIGER 2차전지TOP10레버리지",
-      "price": 939.0,
-      "change_rate": 5.86,
-      "three_month_return": -21.0152,
-      "volume": 4512097
+      "code": "475050",
+      "name": "ACE KPOP포커스",
+      "price": 8500.0,
+      "change_rate": 7.59,
+      "three_month_return": 14.8255,
+      "volume": 2732106
     },
     {
-      "code": "462010",
-      "name": "TIGER 2차전지소재Fn",
-      "price": 4690.0,
-      "change_rate": 5.04,
-      "three_month_return": -3.7716,
-      "volume": 2887357
+      "code": "395290",
+      "name": "HANARO Fn K-POP&미디어",
+      "price": 6050.0,
+      "change_rate": 7.27,
+      "three_month_return": 15.102,
+      "volume": 224244
+    },
+    {
+      "code": "228810",
+      "name": "TIGER 미디어컨텐츠",
+      "price": 3620.0,
+      "change_rate": 6.47,
+      "three_month_return": 10.7491,
+      "volume": 927165
     }
   ]
 }
