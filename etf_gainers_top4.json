@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T21:31:17.342654+00:00",
+  "generated_at": "2026-12-31T02:01:13.601274+00:00",
   "items": [
     {
       "code": "462330",
       "name": "KODEX 2차전지산업레버리지",
       "price": 829.0,
       "change_rate": 7.94,
-      "three_month_return": -20.4146,
+      "three_month_return": -15.6664,
       "volume": 132169687
     },
     {
@@ -14,7 +14,7 @@
       "name": "ACE KPOP포커스",
       "price": 8500.0,
       "change_rate": 7.59,
-      "three_month_return": 14.8255,
+      "three_month_return": 25.2763,
       "volume": 2732106
     },
     {
@@ -22,7 +22,7 @@
       "name": "HANARO Fn K-POP&미디어",
       "price": 6050.0,
       "change_rate": 7.27,
-      "three_month_return": 15.102,
+      "three_month_return": 25.1292,
       "volume": 224244
     },
     {
@@ -30,7 +30,7 @@
       "name": "TIGER 미디어컨텐츠",
       "price": 3620.0,
       "change_rate": 6.47,
-      "three_month_return": 10.7491,
+      "three_month_return": 19.2751,
       "volume": 927165
     }
   ]
